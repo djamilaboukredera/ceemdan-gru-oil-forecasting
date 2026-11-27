@@ -1,0 +1,10 @@
+# Versions used for the reported results (Python 3.12, NVIDIA Tesla T4)
+numpy==2.0.2
+pandas==2.3.3
+scipy>=1.13
+scikit-learn==1.6.1
+umap-learn==0.5.11
+tensorflow==2.19.0
+EMD-signal>=1.6.0
+joblib>=1.4
+matplotlib>=3.8
