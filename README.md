@@ -21,7 +21,9 @@ src/
   selection.py       selection of window and delta on validation
   run_test.py        test forecasts, 9 models x 2 targets x 3 horizons x 3 seeds (+ level versions)
   summarise.py       MAE, relative MAE, DM tests, paired comparisons
+  export_forecasts.py  collects all test forecasts in forecasts/forecasts_test.csv
 analysis/            supplementary analyses of the appendix (see below)
+forecasts/           test-block forecasts of all runs (normalised units)
 decompositions/      stored rolling decompositions (if included, see DATA.md)
 results/             result tables
 ```
