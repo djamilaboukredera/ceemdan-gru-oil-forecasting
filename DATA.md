@@ -10,7 +10,7 @@ File: `data/data.csv`, daily frequency, trading days, not redistributed with the
 | PRO | propane price |
 | COM | commodity price index |
 | GAS | natural gas price |
-| RDL | (as in the data set of Yan et al., 2021) |
+| RDL | Real Dollar Index  |
 | RUB | rubber price |
 | GOLD | gold price |
 | SIL | silver price |
